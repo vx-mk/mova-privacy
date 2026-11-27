@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mova Helper Privacy Policy</title>
+<style>
+/* Standalone page to host at a public address for the Microsoft Store listing of Mova Helper. Plain and readable in light and dark. */
+:root { --bg: #FFFFFF; --fg: #16191D; --grey: #5A626C; --line: #E3E6EA; --accent: #0E8F66; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1013; --fg: #ECEEF1; --grey: #9BA3AE; --line: #2A3038; --accent: #4FE0B0; color-scheme: dark; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: 40px max(16px, env(safe-area-inset-left, 0px)) 64px max(16px, env(safe-area-inset-right, 0px)); }
+article { max-width: 66ch; margin: 0 auto; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 19px; margin: 34px 0 8px; }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 22px; margin: 0 0 10px; }
+.meta { color: var(--grey); margin-bottom: 26px; }
+.summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin: 0 0 8px; }
+a { color: var(--accent); }
+</style>
+</head>
+<body>
+<article id="policy">
+<h1>Mova Helper privacy policy</h1>
+<p class="meta">Last updated: 27 November 2026 · App: Mova Helper (Windows), the companion to the Mova Android app · Developer: vxmk</p>
+
+<p class="summary"><strong>In short:</strong> Mova Helper does not collect, sell or share your personal data. There is no account, no advertising and no tracking, and the helper itself never connects to the internet. It only talks to your own phone on your local network, and to OBS on the same PC if you choose to use that.</p>
+
+<h2>What Mova Helper does</h2>
+<p>Mova Helper runs on your Windows PC and receives what you do in the Mova app on your phone (touches, key presses, clicks, pointer movements, Deck buttons) and carries it out on the PC, as if you had used the keyboard and mouse. The connection is made over your local network (Wi-Fi mode), is encrypted end to end, and can only be read by your phone and your PC. Nothing is sent to the developer or to any website.</p>
+<p>Mova Helper does not keep a record of what you type or click.</p>
+
+<h2>What Mova Helper shows or sends to your paired phone</h2>
+<p>So the Deck on your phone is useful, Mova Helper tells your paired phone a few things, only over that same local, encrypted connection:</p>
+<ul>
+  <li><strong>The program in front.</strong> The name of the program you are currently working in, so the Deck can switch to that program's buttons. It is not saved.</li>
+  <li><strong>Programs and scripts you can start.</strong> The names of programs in your Start menu and of scripts in the Mova Scripts folder, so you can pick them as Deck buttons. The phone sends back only a name; the PC decides what it means, so a phone can never make the PC run something that is not offered here.</li>
+  <li><strong>OBS status.</strong> If you connect OBS Studio, the current scene and whether you are streaming, recording or muted.</li>
+  <li><strong>Presenter overlay.</strong> When you use the laser or spotlight in presenter mode, Mova Helper draws a red dot or a dimmed screen with a bright circle that follows your mouse. It does not capture or record your screen.</li>
+</ul>
+
+<h2>What Mova Helper saves on your PC</h2>
+<p>Mova Helper saves these in your Windows user folder (<code>%APPDATA%\Mova</code>) and nowhere else:</p>
+<ul>
+  <li>The phones you paired (their names and pairing keys).</li>
+  <li>Your helper settings, such as whether it starts with Windows.</li>
+  <li>The OBS password, only if you enter one to connect OBS.</li>
+</ul>
+<p>You can delete all of this by removing a phone in Mova Helper, by deleting the <code>Mova</code> folder in <code>%APPDATA%</code>, or by uninstalling the app.</p>
+
+<h2>Network and Windows permissions</h2>
+<ul>
+  <li><strong>Local network only.</strong> Mova Helper listens for your phone on your local network (TCP port 47800) and announces itself there, the way a printer does, so the phone can find the PC. The helper makes no connection to the internet. The only other connection it makes is to OBS on this same PC (address 127.0.0.1). If you make a Deck button that opens a website, Windows opens that link in your normal browser, and the website is then covered by its own privacy policy.</li>
+  <li><strong>Firewall rule.</strong> Once, with your permission (a Windows admin prompt), Mova Helper adds a Windows Firewall rule that lets only this program receive connections on that port.</li>
+  <li><strong>Start with Windows.</strong> This is off unless you turn it on in Mova Helper. If you do, it adds itself to your Windows startup list, and turning it off removes it.</li>
+  <li><strong>Keyboard and mouse control.</strong> To work as a remote, Mova Helper sends keyboard and mouse input to Windows, as if typed on the PC. It does not read your keyboard, your clipboard or your files.</li>
+</ul>
+<p>Mova Helper does not ask for your location, contacts, photos, microphone or camera.</p>
+
+<h2>Purchases and accounts</h2>
+<p>Mova Helper has no account, no advertising, no tracking and no purchases. Wi-Fi mode is unlocked by Mova Pro, a one-time purchase in the Mova Android app through Google Play. It is covered by the <a href="https://vx-mk.github.io/mova-privacy/">Mova privacy policy</a>.</p>
+
+<h2>Children</h2>
+<p>Mova Helper is not directed at children under 13 and does not knowingly collect any information from anyone, including children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with a new "Last updated" date. If a change ever means Mova Helper handles your data differently, the app will tell you before it happens.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:vanra.work@gmail.com">vanra.work@gmail.com</a></p>
+</article>
+</body>
+</html>
